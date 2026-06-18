@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Contenedor de doble columna: Sidebar + Contenido */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Estilos de la barra lateral */
+.sidebar {
+    width: 260px;
+    background-color: #262626;
+    padding: 25px;
+    border-right: 1px solid #404040;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff5722;
+    margin-bottom: 40px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    display: block;
+    color: #cccccc;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: #ff5722;
+    color: white;
+}
+
+.nav-links a.logout-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Estilos del área de trabajo */
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #333333;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.top-bar h2 {
+    color: #ff5722;
+    text-transform: uppercase;
+    font-size: 22px;
+}
+
+.user-info {
+    background-color: #333333;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    border: 1px solid #404040;
+}
+
+/* Cuadrícula de tarjetas */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: #262626;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid #ff5722;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #ff5722;
+    font-size: 18px;
+}
+
+.card p {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ff5722;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #e64a19;
+}
